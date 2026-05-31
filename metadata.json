@@ -1,0 +1,6 @@
+{
+  "name": "HireMind AI",
+  "description": "Context-Aware AI Candidate Intelligence & Recruitment System using hybrid semantic scoring, behavioral intelligence, and explainable AI candidate ranking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
